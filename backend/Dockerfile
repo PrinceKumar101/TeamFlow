@@ -11,6 +11,6 @@ COPY --chown=appuser:appgroup . .
 
 USER appuser
 
-EXPOSE 5000
+EXPOSE 3000
 CMD ["node", "server.js"]
 
